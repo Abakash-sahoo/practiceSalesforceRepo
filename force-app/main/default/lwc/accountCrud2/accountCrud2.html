@@ -1,0 +1,21 @@
+<template>
+    
+    <template if:true={accounts}>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={accounts} for:item="account">
+                    <tr key={account.Id}>
+                        <td>{account.Name}</td>
+                        <td>{account.Phone}</td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </template>
+</template>

@@ -1,0 +1,12 @@
+
+.form-container {
+    padding: 16px;
+    border: 1px solid #dddbda;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+lightning-input,
+lightning-combobox {
+    margin-bottom: 12px;
+}
